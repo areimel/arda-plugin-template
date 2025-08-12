@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "name": "Your Plugin",
+    "tagline": "Plugin Made Simple",
+    "shortName": "YPN",
+    "logoText": "Your Plugin",
+    "accentColor": "blue",
+    "theme": {
+      "primary": "hsl(240 5.9% 10%)",
+      "primaryForeground": "hsl(0 0% 98%)",
+      "accent": "hsl(240 4.8% 95.9%)",
+      "accentForeground": "hsl(240 5.9% 10%)"
+    }
+  },
+  "product": {
+    "type": "JavaScript Plugin",
+    "category": "Developer Tools",
+    "bundleSize": "<5KB",
+    "license": "MIT",
+    "status": "Template",
+    "version": "1.0.0"
+  },
+  "features": {
+    "primary": [
+      {
+        "title": "Lightweight & Fast",
+        "description": "Minimal footprint with maximum performance. Built for speed without compromising functionality.",
+        "icon": "zap",
+        "color": "blue"
+      },
+      {
+        "title": "Modular Architecture",
+        "description": "Built with orchestrator pattern for easy extension and customization. Add only what you need.",
+        "icon": "puzzle",
+        "color": "green"
+      },
+      {
+        "title": "Feature Management",
+        "description": "Dynamic feature toggling and management with comprehensive lifecycle hooks.",
+        "icon": "settings-2",
+        "color": "purple"
+      },
+      {
+        "title": "Universal Integration",
+        "description": "Works with any website, framework, or platform. CDN, NPM, or self-hosted.",
+        "icon": "globe",
+        "color": "cyan"
+      },
+      {
+        "title": "Highly Configurable",
+        "description": "Extensive configuration options with plugin architecture for custom functionality.",
+        "icon": "settings",
+        "color": "orange"
+      },
+      {
+        "title": "Developer Friendly",
+        "description": "Clean APIs, TypeScript support, and comprehensive documentation with examples.",
+        "icon": "code-2",
+        "color": "red"
+      }
+    ],
+    "highlights": [
+      {
+        "label": "Bundle Size",
+        "value": "<5KB",
+        "description": "Gzipped"
+      },
+      {
+        "label": "Zero Dependencies",
+        "value": "0",
+        "description": "External dependencies"
+      },
+      {
+        "label": "Browser Support",
+        "value": "95%+",
+        "description": "Modern browsers"
+      }
+    ]
+  }
+} 

@@ -1,0 +1,53 @@
+{
+  "site": {
+    "name": "Your Plugin",
+    "description": "Your Plugin Description - A lightweight, modular JavaScript plugin built with the orchestrator architecture pattern.",
+    "url": "https://your-plugin-website.com",
+    "keywords": ["plugin", "javascript", "typescript", "orchestrator", "modular", "npm", "template", "lightweight"],
+    "author": "Your Name",
+    "language": "en"
+  },
+  "pages": {
+    "home": {
+      "title": "Your Plugin - Plugin Made Simple",
+      "description": "Your Plugin Description - Deploy your plugin in minutes with our lightweight, modular architecture. Developer-friendly and highly customizable.",
+      "keywords": ["plugin", "javascript", "modular", "lightweight", "developer tools"],
+      "ogImage": "/og-home.png"
+    },
+    "demo": {
+      "title": "Interactive Demo - Your Plugin",
+      "description": "Try Your Plugin in action. See event tracking, explore the API, and test our interactive playground.",
+      "keywords": ["demo", "interactive", "events", "playground", "api"],
+      "ogImage": "/og-demo.png"
+    },
+    "docs": {
+      "title": "Documentation - Your Plugin",
+      "description": "Complete documentation, API reference, and integration guides for Your Plugin. Get started in minutes.",
+      "keywords": ["documentation", "API", "integration", "guides", "setup"],
+      "ogImage": "/og-docs.png"
+    },
+    "tools": {
+      "title": "Developer Tools - Your Plugin",
+      "description": "Free online tools for developers. Plugin utilities, configuration generators, and more productivity tools.",
+      "keywords": ["tools", "developer", "plugin", "utilities", "generator", "free"],
+      "ogImage": "/og-tools.png"
+    },
+    "plugin-config-builder": {
+      "title": "Plugin Configuration Builder - Free Configuration Tool",
+      "description": "Build custom plugin configurations with our interactive tool. Export ready-to-use configuration objects.",
+      "keywords": ["configuration", "builder", "plugin", "settings", "generator", "free"],
+      "ogImage": "/og-config-builder.png"
+    },
+    "integration-generator": {
+      "title": "Integration Code Generator - Free Plugin Integration Tool",
+      "description": "Generate integration code for your plugin with multiple formats and frameworks. Free tool with copy-paste code.",
+      "keywords": ["integration", "generator", "free", "code", "framework", "plugin"],
+      "ogImage": "/og-integration-generator.png"
+    }
+  },
+  "social": {
+    "twitter": "@your_handle",
+    "github": "https://github.com/your-org/your-plugin",
+    "discord": "https://discord.gg/your-discord"
+  }
+} 

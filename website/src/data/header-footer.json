@@ -1,0 +1,225 @@
+{
+  "header": {
+    "navigation": [
+      {
+        "name": "Home",
+        "href": "/",
+        "external": false
+      },
+      {
+        "name": "Demo",
+        "href": "/demo",
+        "external": false,
+        "dropdown": [
+          {
+            "name": "All Demos",
+            "href": "/demo",
+            "description": "Overview of all demo examples"
+          },
+          {
+            "name": "Basic Usage",
+            "href": "/demo/basic-usage",
+            "description": "Basic plugin initialization and usage"
+          },
+          {
+            "name": "Feature Management",
+            "href": "/demo/feature-management",
+            "description": "Dynamic feature toggling and management"
+          },
+          {
+            "name": "Configuration",
+            "href": "/demo/configuration",
+            "description": "Plugin configuration and customization"
+          }
+        ]
+      },
+      {
+        "name": "Tools",
+        "href": "/tools",
+        "external": false,
+        "dropdown": [
+          {
+            "name": "All Tools",
+            "href": "/tools",
+            "description": "Complete toolkit overview"
+          },
+          {
+            "name": "Configuration Builder",
+            "href": "/tools/config-builder",
+            "description": "Generate plugin configuration objects"
+          },
+          {
+            "name": "Integration Generator",
+            "href": "/tools/integration-generator",
+            "description": "Generate integration code for frameworks"
+          }
+        ]
+      },
+      {
+        "name": "Docs",
+        "href": "/docs",
+        "external": false,
+        "dropdown": [
+          {
+            "name": "Documentation",
+            "href": "/docs",
+            "description": "Complete documentation overview"
+          },
+          {
+            "name": "Installation",
+            "href": "/docs/installation",
+            "description": "Getting started guide"
+          },
+          {
+            "name": "API Reference",
+            "href": "/docs/api",
+            "description": "Complete API documentation"
+          },
+          {
+            "name": "Frameworks",
+            "href": "/docs/frameworks",
+            "description": "Framework-specific guides"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "primary": {
+        "text": "Get Started",
+        "href": "#get-started",
+        "variant": "default"
+      },
+      "secondary": {
+        "text": "GitHub",
+        "href": "https://github.com/your-org/your-plugin",
+        "variant": "outline",
+        "external": true
+      }
+    }
+  },
+  "footer": {
+    "sections": [
+      {
+        "title": "Product",
+        "links": [
+          {
+            "name": "Features",
+            "href": "/#features"
+          },
+          {
+            "name": "Demo",
+            "href": "/demo"
+          },
+          {
+            "name": "Getting Started",
+            "href": "/#getting-started"
+          },
+          {
+            "name": "Changelog",
+            "href": "/changelog"
+          }
+        ]
+      },
+      {
+        "title": "Developers",
+        "links": [
+          {
+            "name": "Documentation",
+            "href": "/docs"
+          },
+          {
+            "name": "API Reference",
+            "href": "/docs/api"
+          },
+          {
+            "name": "Examples",
+            "href": "/docs/examples"
+          },
+          {
+            "name": "GitHub",
+            "href": "https://github.com/your-org/your-plugin",
+            "external": true
+          }
+        ]
+      },
+      {
+        "title": "Support",
+        "links": [
+          {
+            "name": "Help Center",
+            "href": "/help"
+          },
+          {
+            "name": "Community",
+            "href": "https://discord.gg/your-discord",
+            "external": true
+          },
+          {
+            "name": "Contact",
+            "href": "/contact"
+          },
+          {
+            "name": "Status",
+            "href": "https://status.your-plugin.com",
+            "external": true
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {
+            "name": "About",
+            "href": "/about"
+          },
+          {
+            "name": "Blog",
+            "href": "/blog"
+          },
+          {
+            "name": "Privacy",
+            "href": "/privacy"
+          },
+          {
+            "name": "Terms",
+            "href": "/terms"
+          }
+        ]
+      }
+    ],
+    "legal": {
+      "copyright": "© 2024 Your Company. All rights reserved.",
+      "links": [
+        {
+          "name": "Privacy Policy",
+          "href": "/privacy"
+        },
+        {
+          "name": "Terms of Service",
+          "href": "/terms"
+        },
+        {
+          "name": "Cookie Policy",
+          "href": "/cookies"
+        }
+      ]
+    },
+    "social": [
+      {
+        "name": "GitHub",
+        "href": "https://github.com/your-org/your-plugin",
+        "icon": "github"
+      },
+      {
+        "name": "Twitter",
+        "href": "https://twitter.com/your_handle",
+        "icon": "twitter"
+      },
+      {
+        "name": "Discord",
+        "href": "https://discord.gg/your-discord",
+        "icon": "discord"
+      }
+    ]
+  }
+} 
